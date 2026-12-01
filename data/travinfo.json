@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:16:37.091Z",
+ "opdateret": "2026-12-01T22:32:18.142Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 98,
+   "starter": 99,
    "sejre": 17,
-   "toer": 11,
+   "toer": 12,
    "treer": 12,
    "procent": 17,
-   "praemier": 399500
+   "praemier": 404500
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 220,
+   "starter": 222,
    "sejre": 37,
-   "toer": 30,
+   "toer": 31,
    "treer": 23,
    "procent": 17,
-   "praemier": 818428
+   "praemier": 823428
   },
   {
    "aar": 2025,
@@ -226,9 +226,9 @@
    "foedt": "2023-05-15",
    "far": "Ens Snapshot (US)",
    "mor": "Petra Skov",
-   "starter": 19,
-   "placeringer": "1-1-2",
-   "praemier": 34250,
+   "starter": 20,
+   "placeringer": "1-2-2",
+   "praemier": 39250,
    "rekord": "16,6ak 16,9am"
   },
   {
@@ -311,6 +311,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838462-657122",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 657122,
+   "hest": "Maserati Flamingo",
+   "placering": "2",
+   "tid": "18,3a",
+   "distance": 2060,
+   "praemie": 5000
+  },
   {
    "id": "838379-657848",
    "dato": "2026-11-23",
@@ -1958,19 +1970,27 @@
  ],
  "kommende": [
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 657122,
-   "hest": "Maserati Flamingo",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
    "dato": "2026-12-04",
    "bane": "Od",
    "loeb": 4,
    "hestId": 648160,
    "hest": "Hit Me",
+   "kusk": "Magnus M. Nielsen"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 659474,
+   "hest": "Giulia Di Masi (DE)",
+   "kusk": "Magnus M. Nielsen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 657848,
+   "hest": "Giovanni (SE)",
    "kusk": "Magnus M. Nielsen"
   }
  ]
