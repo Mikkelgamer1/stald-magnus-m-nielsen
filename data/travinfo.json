@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T05:09:17.891Z",
+ "opdateret": "2026-12-05T13:15:12.826Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 99,
+   "starter": 100,
    "sejre": 17,
-   "toer": 12,
+   "toer": 13,
    "treer": 12,
    "procent": 17,
-   "praemier": 404500
+   "praemier": 409500
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 222,
+   "starter": 225,
    "sejre": 37,
-   "toer": 31,
-   "treer": 23,
-   "procent": 17,
-   "praemier": 823428
+   "toer": 32,
+   "treer": 24,
+   "procent": 16,
+   "praemier": 831928
   },
   {
    "aar": 2025,
@@ -148,9 +148,9 @@
    "foedt": "2019-07-20",
    "far": "Michael's Turn (US)",
    "mor": "Karin (SE)",
-   "starter": 62,
-   "placeringer": "6-8-12",
-   "praemier": 252500,
+   "starter": 63,
+   "placeringer": "6-9-12",
+   "praemier": 257500,
    "rekord": "23,2k *14,7m 16,3l 12,7ak 12,6am"
   },
   {
@@ -311,6 +311,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838551-648160",
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 4,
+   "hestId": 648160,
+   "hest": "Hit Me",
+   "placering": "2",
+   "tid": "15,2a",
+   "distance": 2140,
+   "praemie": 5000
+  },
   {
    "id": "838462-657122",
    "dato": "2026-11-30",
@@ -1969,14 +1981,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-04",
-   "bane": "Od",
-   "loeb": 4,
-   "hestId": 648160,
-   "hest": "Hit Me",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-05",
    "bane": "År",
