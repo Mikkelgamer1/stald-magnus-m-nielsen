@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:15:12.826Z",
+ "opdateret": "2026-12-06T13:21:49.791Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 225,
+   "starter": 228,
    "sejre": 37,
    "toer": 32,
    "treer": 24,
    "procent": 16,
-   "praemier": 831928
+   "praemier": 836428
   },
   {
    "aar": 2025,
@@ -1981,14 +1981,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 659474,
-   "hest": "Giulia Di Masi (DE)",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-07",
    "bane": "Ål",
