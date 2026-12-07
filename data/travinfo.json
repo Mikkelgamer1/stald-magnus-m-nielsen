@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:21:49.791Z",
+ "opdateret": "2026-12-07T15:07:47.469Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -1987,6 +1987,30 @@
    "loeb": 3,
    "hestId": 657848,
    "hest": "Giovanni (SE)",
+   "kusk": "Magnus M. Nielsen"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656534,
+   "hest": "Malik",
+   "kusk": "Magnus M. Nielsen"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 657122,
+   "hest": "Maserati Flamingo",
+   "kusk": "Magnus M. Nielsen"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 91,
+   "hestId": 659427,
+   "hest": "Nicely Music (SE)",
    "kusk": "Magnus M. Nielsen"
   }
  ]
