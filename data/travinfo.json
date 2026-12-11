@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-10T19:34:31.086Z",
+ "opdateret": "2026-12-11T20:47:00.653Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,7 +9,7 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 101,
+   "starter": 103,
    "sejre": 17,
    "toer": 13,
    "treer": 12,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 234,
+   "starter": 237,
    "sejre": 37,
    "toer": 32,
    "treer": 24,
    "procent": 16,
-   "praemier": 846428
+   "praemier": 848428
   },
   {
    "aar": 2025,
@@ -200,10 +200,10 @@
    "foedt": "2023-04-28",
    "far": "Ens Snapshot (US)",
    "mor": "Væsterbo Minx (SE)",
-   "starter": 3,
+   "starter": 4,
    "placeringer": "0-0-0",
    "praemier": 0,
-   "rekord": "21,8m"
+   "rekord": "21,8m 20,0am"
   },
   {
    "id": 657408,
@@ -226,10 +226,10 @@
    "foedt": "2023-05-15",
    "far": "Ens Snapshot (US)",
    "mor": "Petra Skov",
-   "starter": 20,
+   "starter": 21,
    "placeringer": "1-2-2",
    "praemier": 39250,
-   "rekord": "16,6ak 16,9am"
+   "rekord": "16,6ak 16,8am"
   },
   {
    "id": 656908,
@@ -311,6 +311,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838628-657122",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 657122,
+   "hest": "Maserati Flamingo",
+   "placering": "0",
+   "tid": "16,8a",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838626-656534",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656534,
+   "hest": "Malik",
+   "placering": "0",
+   "tid": "20,0ag",
+   "distance": 2060,
+   "praemie": 0
+  },
   {
    "id": "838583-657848",
    "dato": "2026-12-07",
@@ -1993,30 +2017,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656534,
-   "hest": "Malik",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 657122,
-   "hest": "Maserati Flamingo",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 91,
-   "hestId": 659427,
-   "hest": "Nicely Music (SE)",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-12",
    "bane": "Od",
