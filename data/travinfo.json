@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-11T20:47:00.653Z",
+ "opdateret": "2026-12-12T19:32:16.793Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 103,
+   "starter": 104,
    "sejre": 17,
-   "toer": 13,
+   "toer": 14,
    "treer": 12,
-   "procent": 17,
-   "praemier": 409500
+   "procent": 16,
+   "praemier": 413500
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 237,
+   "starter": 241,
    "sejre": 37,
-   "toer": 32,
+   "toer": 33,
    "treer": 24,
-   "procent": 16,
-   "praemier": 848428
+   "procent": 15,
+   "praemier": 856428
   },
   {
    "aar": 2025,
@@ -239,9 +239,9 @@
    "foedt": "2023-06-13",
    "far": "Dream Kåsgård",
    "mor": "Naval Brogård",
-   "starter": 9,
-   "placeringer": "0-1-2",
-   "praemier": 38000,
+   "starter": 10,
+   "placeringer": "0-2-2",
+   "praemier": 42000,
    "rekord": "18,2m 16,8ak 16,0am"
   },
   {
@@ -311,6 +311,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838644-656908",
+   "dato": "2026-12-12",
+   "bane": "Od",
+   "loeb": 4,
+   "hestId": 656908,
+   "hest": "Morten's Kåsgård",
+   "placering": "2",
+   "tid": "18,7a",
+   "distance": 2140,
+   "praemie": 4000
+  },
   {
    "id": "838628-657122",
    "dato": "2026-12-11",
@@ -2016,14 +2028,5 @@
    "praemie": 450
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-12",
-   "bane": "Od",
-   "loeb": 4,
-   "hestId": 656908,
-   "hest": "Morten's Kåsgård",
-   "kusk": "Magnus M. Nielsen"
-  }
- ]
+ "kommende": []
 }
