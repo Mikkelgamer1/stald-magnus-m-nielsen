@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:44:01.825Z",
+ "opdateret": "2026-12-16T00:16:31.655Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -2028,5 +2028,14 @@
    "praemie": 450
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 659474,
+   "hest": "Giulia Di Masi (DE)",
+   "kusk": "Magnus M. Nielsen"
+  }
+ ]
 }
