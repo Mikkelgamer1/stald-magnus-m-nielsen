@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T09:59:01.604Z",
+ "opdateret": "2026-12-20T10:04:17.076Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,7 +9,7 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 104,
+   "starter": 105,
    "sejre": 17,
    "toer": 14,
    "treer": 12,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 243,
+   "starter": 248,
    "sejre": 38,
    "toer": 34,
-   "treer": 24,
-   "procent": 16,
-   "praemier": 871428
+   "treer": 25,
+   "procent": 15,
+   "praemier": 878928
   },
   {
    "aar": 2025,
@@ -122,7 +122,7 @@
    "foedt": "2021-04-30",
    "far": "Propulsion (US)",
    "mor": "Georgina Corner (DE)",
-   "starter": 24,
+   "starter": 25,
    "placeringer": "4-2-0",
    "praemier": 60475,
    "rekord": "16,0m 15,2ak"
@@ -311,6 +311,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838710-659474",
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 659474,
+   "hest": "Giulia Di Masi (DE)",
+   "placering": "0",
+   "tid": "17,7ag",
+   "distance": 1800,
+   "praemie": 0
+  },
   {
    "id": "838644-656908",
    "dato": "2026-12-12",
@@ -2029,14 +2041,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-19",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 659474,
-   "hest": "Giulia Di Masi (DE)",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-24",
    "bane": "Sk",
