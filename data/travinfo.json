@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T11:24:44.139Z",
+ "opdateret": "2026-12-25T11:28:40.657Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 105,
-   "sejre": 17,
+   "starter": 107,
+   "sejre": 18,
    "toer": 14,
    "treer": 12,
-   "procent": 16,
-   "praemier": 413500
+   "procent": 17,
+   "praemier": 428500
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 248,
-   "sejre": 38,
+   "starter": 250,
+   "sejre": 39,
    "toer": 34,
    "treer": 25,
-   "procent": 15,
-   "praemier": 878928
+   "procent": 16,
+   "praemier": 893928
   },
   {
    "aar": 2025,
@@ -200,7 +200,7 @@
    "foedt": "2023-04-28",
    "far": "Ens Snapshot (US)",
    "mor": "Væsterbo Minx (SE)",
-   "starter": 4,
+   "starter": 5,
    "placeringer": "0-0-0",
    "praemier": 0,
    "rekord": "21,8m 20,0am"
@@ -226,9 +226,9 @@
    "foedt": "2023-05-15",
    "far": "Ens Snapshot (US)",
    "mor": "Petra Skov",
-   "starter": 21,
-   "placeringer": "1-2-2",
-   "praemier": 39250,
+   "starter": 22,
+   "placeringer": "2-2-2",
+   "praemier": 54250,
    "rekord": "16,6ak 16,8am"
   },
   {
@@ -311,6 +311,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838756-657122",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 657122,
+   "hest": "Maserati Flamingo",
+   "placering": "1",
+   "tid": "17,1a",
+   "distance": 2060,
+   "praemie": 15000
+  },
+  {
+   "id": "838754-656534",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656534,
+   "hest": "Malik",
+   "placering": "0",
+   "tid": "opgg",
+   "distance": 2000,
+   "praemie": 0
+  },
   {
    "id": "838710-659474",
    "dato": "2026-12-19",
@@ -1440,18 +1464,6 @@
    "praemie": 0
   },
   {
-   "id": "833824-654702",
-   "dato": "2026-03-27",
-   "bane": "Od",
-   "loeb": 2,
-   "hestId": 654702,
-   "hest": "Leopold",
-   "placering": "4",
-   "tid": "17,9a",
-   "distance": 2140,
-   "praemie": 2500
-  },
-  {
    "id": "833824-652343",
    "dato": "2026-03-27",
    "bane": "Od",
@@ -1462,6 +1474,18 @@
    "tid": "20,2ag",
    "distance": 2140,
    "praemie": 2000
+  },
+  {
+   "id": "833824-654702",
+   "dato": "2026-03-27",
+   "bane": "Od",
+   "loeb": 2,
+   "hestId": 654702,
+   "hest": "Leopold",
+   "placering": "4",
+   "tid": "17,9a",
+   "distance": 2140,
+   "praemie": 2500
   },
   {
    "id": "833696-648160",
@@ -2041,22 +2065,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656534,
-   "hest": "Malik",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 657122,
-   "hest": "Maserati Flamingo",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-29",
    "bane": "Ål",
