@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T11:06:31.628Z",
+ "opdateret": "2026-12-28T12:58:48.200Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -102,6 +102,19 @@
  ],
  "heste": [
   {
+   "id": 655663,
+   "navn": "Duval di Masi (DE)",
+   "alder": 5,
+   "koen": "Vallak",
+   "foedt": "2021-03-28",
+   "far": "Love You (FR)",
+   "mor": "Scully Sas (US)",
+   "starter": 38,
+   "placeringer": "4-5-5",
+   "praemier": 133190,
+   "rekord": "*19,6k 18,1m 13,1ak 14,5am 15,3al"
+  },
+  {
    "id": 657848,
    "navn": "Giovanni (SE)",
    "alder": 4,
@@ -191,6 +204,19 @@
    "placeringer": "8-3-3",
    "praemier": 953834,
    "rekord": "18,7k 14,3m 12,9ak *12,2am *12,6al"
+  },
+  {
+   "id": 656455,
+   "navn": "Magic Speed",
+   "alder": 3,
+   "koen": "Vallak",
+   "foedt": "2023-04-02",
+   "far": "Maharajah (SE)",
+   "mor": "Ivory Mearas (SE)",
+   "starter": 11,
+   "placeringer": "0-4-4",
+   "praemier": 436750,
+   "rekord": "17,5m 13,6am 13,6al"
   },
   {
    "id": 656534,
@@ -305,6 +331,45 @@
    "far": "Googoo Gaagaa (US)",
    "mor": "Wannabe",
    "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
+   "id": 660413,
+   "navn": "Onyx Speed",
+   "alder": 1,
+   "koen": "Hingst",
+   "foedt": "2025-04-22",
+   "far": "Tetrick Wania (SE)",
+   "mor": "I D Finesse (NO)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
+   "id": 660486,
+   "navn": "Ottilia Udsen",
+   "alder": 1,
+   "koen": "Hoppe",
+   "foedt": "2025-05-04",
+   "far": "San Moteur (SE)",
+   "mor": "Marit Udsen (SE)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
+   "id": 662448,
+   "navn": "Ronettes Boko (SE)",
+   "alder": 3,
+   "koen": "Hoppe",
+   "foedt": "2023-04-02",
+   "far": "Calgary Games (SE)",
+   "mor": "Alcione Font (IT)",
+   "starter": 1,
    "placeringer": "0-0-0",
    "praemier": 0,
    "rekord": ""
