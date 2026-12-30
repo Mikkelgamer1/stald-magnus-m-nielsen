@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:25:14.250Z",
+ "opdateret": "2026-12-30T11:48:19.789Z",
  "traener": {
   "foedt": 2001,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 107,
+   "starter": 112,
    "sejre": 18,
    "toer": 14,
    "treer": 12,
-   "procent": 17,
-   "praemier": 428500
+   "procent": 16,
+   "praemier": 441500
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 250,
+   "starter": 255,
    "sejre": 39,
    "toer": 34,
    "treer": 25,
-   "procent": 16,
-   "praemier": 893928
+   "procent": 15,
+   "praemier": 906928
   },
   {
    "aar": 2025,
@@ -122,9 +122,9 @@
    "foedt": "2022-03-29",
    "far": "Bold Eagle (FR)",
    "mor": "She Has It (US)",
-   "starter": 12,
+   "starter": 13,
    "placeringer": "3-3-2",
-   "praemier": 91820,
+   "praemier": 93820,
    "rekord": "16,7m 14,4am"
   },
   {
@@ -161,9 +161,9 @@
    "foedt": "2019-07-20",
    "far": "Michael's Turn (US)",
    "mor": "Karin (SE)",
-   "starter": 63,
+   "starter": 64,
    "placeringer": "6-9-12",
-   "praemier": 257500,
+   "praemier": 261000,
    "rekord": "23,2k *14,7m 16,3l 12,7ak 12,6am"
   },
   {
@@ -187,7 +187,7 @@
    "foedt": "2021-04-16",
    "far": "Great Challenger (US)",
    "mor": "Rigoletto",
-   "starter": 34,
+   "starter": 35,
    "placeringer": "10-4-1",
    "praemier": 127000,
    "rekord": "15,0m *15,8ak *14,3am *15,4al"
@@ -200,9 +200,9 @@
    "foedt": "2021-04-12",
    "far": "Express Bourbon (FR)",
    "mor": "Another C N",
-   "starter": 33,
+   "starter": 34,
    "placeringer": "8-3-3",
-   "praemier": 953834,
+   "praemier": 958834,
    "rekord": "18,7k 14,3m 12,9ak *12,2am *12,6al"
   },
   {
@@ -265,10 +265,10 @@
    "foedt": "2023-06-13",
    "far": "Dream Kåsgård",
    "mor": "Naval Brogård",
-   "starter": 10,
+   "starter": 11,
    "placeringer": "0-2-2",
-   "praemier": 42000,
-   "rekord": "18,2m 16,8ak 16,0am"
+   "praemier": 44500,
+   "rekord": "18,2m 14,6ak 16,0am"
   },
   {
    "id": 658587,
@@ -376,6 +376,66 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838832-651228",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 651228,
+   "hest": "Karat C N",
+   "placering": "5",
+   "tid": "13,6a",
+   "distance": 2140,
+   "praemie": 5000
+  },
+  {
+   "id": "838835-657848",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 657848,
+   "hest": "Giovanni (SE)",
+   "placering": "7",
+   "tid": "14,7a",
+   "distance": 2140,
+   "praemie": 2000
+  },
+  {
+   "id": "838840-656908",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 8,
+   "hestId": 656908,
+   "hest": "Morten's Kåsgård",
+   "placering": "4",
+   "tid": "14,6a",
+   "distance": 1640,
+   "praemie": 2500
+  },
+  {
+   "id": "838831-652343",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 652343,
+   "hest": "Kaiser Faust",
+   "placering": "d",
+   "tid": "g",
+   "distance": 3140,
+   "praemie": 0
+  },
+  {
+   "id": "838830-648160",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 648160,
+   "hest": "Hit Me",
+   "placering": "4",
+   "tid": "15,2",
+   "distance": 2180,
+   "praemie": 3500
+  },
   {
    "id": "838756-657122",
    "dato": "2026-12-24",
@@ -2130,46 +2190,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 5,
-   "hestId": 648160,
-   "hest": "Hit Me",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 652343,
-   "hest": "Kaiser Faust",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 8,
-   "hestId": 656908,
-   "hest": "Morten's Kåsgård",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 9,
-   "hestId": 657848,
-   "hest": "Giovanni (SE)",
-   "kusk": "Magnus M. Nielsen"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 10,
-   "hestId": 651228,
-   "hest": "Karat C N",
-   "kusk": "Magnus M. Nielsen"
-  },
   {
    "dato": "2026-12-30",
    "bane": "År",
